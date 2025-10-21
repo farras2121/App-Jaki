@@ -31,7 +31,9 @@ export default function RootLayout() {
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="+not-found" />
+        <Stack.Screen name="+not-found" options={{ headerTitle: 'not-found' }}  />
+        <Stack.Screen name="jak/jakwar" options={{ headerTitle: 'JakWarta' }}/>
+        <Stack.Screen name="jak/jakres" options={{ headerTitle: 'JakRespons' }}/>
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
